@@ -6,6 +6,14 @@ body
 }
 .navbutton
 {
-    background-color: aquamarine
+    background-color: aquamarine;
+    padding:5px;
+    border-width:thin;
+    border-style:groove;
+    border-color:aquamarine;
+    border-radius: inherit;
+    margin:2px;
+    display:inline-block
 }
+
 
